@@ -108,7 +108,7 @@ Diseño **Brandkit V2** (hecho en Claude Design). Todas las páginas comparten `
 
 Cada página de servicio corresponde a una campaña Search de Google Ads.
 
-**Datos del negocio usados en el sitio (vienen del Brandkit V2):** mantenimiento por intervención (correctivo, preventivo, renovación), cotizado después de la visita · emergencias en máx. 48 h · garantía de 6 meses por escrito en cada intervención · visita de diagnóstico sin costo · +8 años en ingeniería civil · cobertura nacional · Tel/WhatsApp +57 318 349 3168.
+**Datos del negocio usados en el sitio (vienen del Brandkit V2):** mantenimiento por intervención (correctivo, preventivo, renovación), cotizado después de la visita · emergencias en máx. 48 h · garantía de 6 meses por escrito en cada intervención · visita de diagnóstico sin costo · +8 años en ingeniería civil · cobertura nacional · Tel/WhatsApp +57 312 495 8993.
 
 **Suscripción en pausa (2026-11-18):** el plan anual con pago mensual se retiró del sitio mientras se explora; la versión anterior está en `guardado/` (etiqueta git `mantenimiento-suscripcion-v1`). No volver a ofrecer planes ni pago mensual sin que el usuario lo pida.
 
