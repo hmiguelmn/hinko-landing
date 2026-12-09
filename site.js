@@ -25,6 +25,24 @@
     if(a)window.dataLayer.push({event:a.dataset.ev,servicio:a.dataset.svc||svc||page,pagina:location.pathname});
   });
 
+  /* ---------- pantalla de entrada (solo si la visita entra por el inicio; la activa el <head> de index.html) ---------- */
+  // Toda página marca la sesión: quien entra por una página de servicio (Google Ads) no la ve luego en el inicio.
+  try{sessionStorage.setItem('hk_intro','1');}catch(e){}
+  const root=document.documentElement;
+  if(root.classList.contains('intro')){
+    const intro=document.getElementById('intro');
+    const saltar=['pointerdown','keydown','wheel','touchstart'];
+    let fuera=false;
+    const terminar=()=>{
+      if(fuera)return;fuera=true;
+      saltar.forEach(t=>window.removeEventListener(t,terminar));
+      root.classList.replace('intro','intro-fin');
+      setTimeout(()=>{root.classList.remove('intro-fin');intro&&intro.remove();},500);
+    };
+    saltar.forEach(t=>window.addEventListener(t,terminar,{passive:true}));
+    setTimeout(terminar,2000);  // logo completo a los ~1,45 s; medio segundo a la vista y sale
+  }
+
   /* ---------- aviso de cookies (Google Consent Mode v2) ---------- */
   // El consentimiento por defecto ("denied") se fija en el <head> antes de GTM. Aquí se pregunta y se actualiza.
   // La decisión dura 12 meses; luego se vuelve a preguntar.

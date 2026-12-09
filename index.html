@@ -15,6 +15,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Pantalla de entrada: solo si la visita entra por el inicio, una vez por sesión y sin "reducir movimiento". Sin JS no aparece. La retira site.js; el tope de 4 s es por si site.js no carga. -->
+<script>(function(){try{if(/^\/(index(\.html)?)?$/.test(location.pathname)&&!sessionStorage.getItem('hk_intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var r=document.documentElement;r.classList.add('intro');setTimeout(function(){r.classList.remove('intro','intro-fin');},4000);}}catch(e){}})();</script>
 <title>HINKO Ingeniería — Ingeniería civil para edificios</title>
 <meta name="description" content="Mantenimiento integral, adecuaciones, consultoría e interventoría e instalación de cargadores eléctricos. Ingeniería civil con cobertura nacional." />
 <link rel="canonical" href="https://hinko.co/" />
@@ -40,6 +42,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K29SRNGT"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+<!-- Pantalla de entrada: logo de HINKO armado pieza por pieza (estilos en site.css, retiro en site.js) -->
+<div id="intro" aria-hidden="true"><svg class="intro-logo" viewBox="0 0 2576 709" role="presentation">
+  <path class="l-h p" d="M0,6H85V160H382V6H465V376H382V233H85V376H0Z"/>
+  <path class="l-i p" d="M690,6H773V376H690Z"/>
+  <path class="l-n p" d="M996,6H1083L1366,268V6H1451V376H1366L1079,110V376H996Z"/>
+  <path class="l-k g" d="M1829,6H1956L1730,188L1966,376H1838L1604,190Z"/>
+  <path class="l-o p" fill-rule="evenodd" d="M2261,0H2401A175,191 0 0 1 2576,191V191A175,191 0 0 1 2401,382H2261A175,191 0 0 1 2086,191V191A175,191 0 0 1 2261,0ZM2271,76H2390A100,115 0 0 1 2490,191V191A100,115 0 0 1 2390,306H2271A100,115 0 0 1 2171,191V191A100,115 0 0 1 2271,76Z"/>
+  <rect class="l-line g" x="38" y="500" width="2490" height="13"/>
+  <text class="l-sub p" x="473" y="706" textLength="1595" lengthAdjust="spacing">INGENIERÍA</text>
+</svg></div>
 <header class="nav" id="nav"><div class="wrap row">
   <a class="logo" href="/" aria-label="HINKO Ingeniería — Inicio"><img src="assets/logo-knockout.png" alt="HINKO Ingeniería" /></a>
   <nav><ul>
@@ -57,7 +69,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 <section class="hero home" style="padding:0">
-<img class="bg" src="img/edificio.jpg" alt="" style="object-position:50% 42%" />
 <div class="ov"></div><div class="grid"></div>
 <svg class="chev-bg" viewBox="0 0 100 100" aria-hidden="true"><path d="M57.3 19.4 L78.5 19.4 L41.4 50 L80 80.6 L58.7 80.6 L20 50 Z" fill="#CD9A3A"/></svg>
 <div class="wrap inner">

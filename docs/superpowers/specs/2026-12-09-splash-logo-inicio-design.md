@@ -30,10 +30,13 @@ Refuerza la marca en la "puerta de la casa" sin costarle contactos a la pauta de
 - **Activación:** un script en línea en el `<head>` de `index.html` decide antes de pintar y pone la
   clase `intro` en `<html>`. El CSS solo muestra el velo bajo `html.intro`. Sin JS = página normal.
 - **No sale** con `prefers-reduced-motion: reduce`.
-- **Ritmo:** velo navy casi opaco sobre la portada · 0,2–0,8 s H, I, N, O suben escalonadas ·
+- **Ritmo:** velo navy sólido · 0,2–0,8 s H, I, N, O suben escalonadas ·
   0,5–0,9 s el chevrón dorado entra desde la derecha con rebote leve · 0,8–1,2 s la línea dorada se
-  traza de izquierda a derecha · 1,1–1,4 s "INGENIERÍA" · desde 1,6 s el logo crece levemente y se
-  desvanece con el velo. Total ≈ 2,1 s; tope fijo aunque la foto no haya cargado.
+  traza de izquierda a derecha · 1,1–1,4 s "INGENIERÍA" · desde 2,0 s el logo crece levemente y se
+  desvanece con el velo. Total ≈ 2,5 s; tope fijo. (Ajustado al probarlo: con salida a 1,6 s
+  "INGENIERÍA" no alcanzaba a leerse, y con velo translúcido se veía el titular detrás.)
+- **Portada del inicio sin foto** (pedido del usuario el mismo día): se quitó `img/edificio.jpg` del
+  hero; queda el fondo navy con la cuadrícula y el chevrón. `og:image` sigue usando esa foto.
 - **Saltar:** clic/toque, tecla o rueda cierran la animación de inmediato.
 - **Scroll** bloqueado mientras está el velo.
 - **Aviso de cookies:** aparece cuando termina la animación, no encima.
@@ -44,4 +47,4 @@ Refuerza la marca en la "puerta de la casa" sin costarle contactos a la pauta de
 
 ## Queda al criterio de quien construye
 
-Curvas de aceleración exactas, trazado fino del SVG, opacidad exacta del velo (≈ 0,92).
+Curvas de aceleración exactas y trazado fino del SVG.

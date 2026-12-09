@@ -15,8 +15,8 @@
 - Solo `index.html`, `site.css`, `site.js` (más `.claude/launch.json` para probar en local). Las páginas de servicio no se tocan.
 - Clave de sesión: `sessionStorage['hk_intro']='1'`; la pone `site.js` en **todas** las páginas.
 - Clase en `<html>`: `intro` (activa) → `intro-fin` (saliendo, 0,5 s) → ninguna.
-- Colores de `brand.css`: velo `var(--navy)` a opacidad ≈ .92; letras `var(--paper)`; chevrón y línea `var(--gold)`.
-- Duración total ≈ 2,1 s; salida arranca a 1,6 s; tope fijo, no espera a la foto.
+- Colores de `brand.css`: velo `var(--navy)` sólido; letras `var(--paper)`; chevrón y línea `var(--gold)`.
+- Duración total ≈ 2,5 s; salida arranca a 2,0 s; tope fijo, no espera a la foto.
 - No sale con `prefers-reduced-motion: reduce`.
 - Sin eventos de analítica nuevos.
 
